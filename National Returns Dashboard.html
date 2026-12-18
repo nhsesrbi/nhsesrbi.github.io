@@ -1,0 +1,2055 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://nhsesrbi.github.io/National%20Returns%20Dashboard.html" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>National Returns Dashboard - Guide to ESR BI Dashboards</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "National Returns Dashboard";
+        var mkdocs_page_input_path = "National Returns Dashboard.md";
+        var mkdocs_page_url = "/National%20Returns%20Dashboard.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> Guide to ESR BI Dashboards
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">National Returns Dashboard</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#gender-pay-gap">Gender Pay Gap</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#gender-pay-gap-detail">Gender Pay Gap Detail</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#gender-pay-gap-bonus">Gender Pay Gap Bonus</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#gender-pay-gap-bonus-detail">Gender Pay Gap Bonus Detail</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#gender-pay-gap-analysis">Gender Pay Gap Analysis</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#wdes-tab">WDES Tab</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#applicants-appointed-from-shortlisting">Applicants Appointed from Shortlisting</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#employees-entering-the-formal-capability-process">Employees Entering the Formal Capability Process</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#board-voting">Board Voting</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#employees-on-afc-grades-1-9-and-vsm">Employees on AfC Grades 1-9 and VSM</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#wres-tab">WRES Tab</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#applicants-appointed-from-shortlisting_1">Applicants Appointed from Shortlisting</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#employees-accessing-non-mandatory-training">Employees Accessing Non-Mandatory Training</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#employees-entering-the-formal-disciplinary-process">Employees Entering the Formal Disciplinary Process</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#board-voting_1">Board Voting</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#employees-on-afc-grades-1-9-vsm-and-medical-and-dental">Employees on AfC Grades 1-9, VSM and Medical and Dental</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ons-return-tab">ONS Return Tab</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#ons-return-summary">ONS Return Summary</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#ons-return-detail">ONS Return Detail</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#provider-workforce-return">Provider Workforce Return</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#fte-by-staff-group">FTE by Staff Group</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#wte-vacancies">WTE Vacancies</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#maternity-breakdown">Maternity Breakdown</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ethnicity-pay-gap">Ethnicity Pay Gap</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#ethnicity-pay-gap-detail">Ethnicity Pay Gap Detail</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#ethnicity-pay-gap-bonus">Ethnicity Pay Gap Bonus</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#ethnicity-pay-gap-bonus-detail">Ethnicity Pay Gap Bonus Detail</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#disability-pay-gap">Disability Pay Gap</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#disability-pay-gap-detail">Disability Pay Gap Detail</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#disability-pay-gap-bonus">Disability Pay Gap Bonus</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#disability-pay-gap-bonus-detail">Disability Pay Gap Bonus Detail</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#staff-survey">Staff Survey</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#substantive-bank">Substantive / Bank</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ashe">ASHE</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#assignments">Assignments</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#ashe-employee-detail">ASHE Employee Detail</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#ashe-annual-leave">ASHE Annual Leave</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#payroll-pension">Payroll &amp; Pension</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#ashe-payroll">ASHE Payroll</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#ashe-pension-schemes">ASHE Pension Schemes</a>
+    </li>
+        </ul>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="Absence%20Dashboard.html">Absence Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="Appraisal%20Reviews%20Dashboard.html">Appraisal Reviews Dashboard</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Guide to ESR BI Dashboards</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">National Returns Dashboard</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="national-returns-dashboard">National Returns Dashboard</h1>
+<p>Description</p>
+<p>This dashboard is designed to enable users to report all analyses which
+aid in completing centrally required returns together in one place.</p>
+<p>This includes:</p>
+<ul>
+<li>
+<p>Gender Pay Gap (GPG)</p>
+</li>
+<li>
+<p>Ethnicity Pay Gap (EPG)</p>
+</li>
+<li>
+<p>Disability Pay Gap (DPG)</p>
+</li>
+<li>
+<p>Workforce Disability Equality Standard (WDES)</p>
+</li>
+<li>
+<p>Workforce Race Equality Standard (WRES)</p>
+</li>
+<li>
+<p>Office of National Statistics (ONS)</p>
+</li>
+<li>
+<p>Provider Workforce Return</p>
+</li>
+<li>
+<p>Staff Survey</p>
+</li>
+<li>
+<p>Annual Survey of Hours and Earnings (ASHE)</p>
+</li>
+</ul>
+<p>Allocation</p>
+<p>This dashboard is available to the following URPs:</p>
+<p>XXX BI Administration</p>
+<p>XXX HR Administration</p>
+<p>XXX HR Administration (With RA)</p>
+<p>XXX HR Management</p>
+<p>XXX Payroll Administration (Please see access restrictions below)</p>
+<p>XXX Payroll Super Administration (Please see access restrictions below)</p>
+<p><strong>Please note</strong> that Payroll Administration and Payroll Super
+Administration URPs only have access to the following pages within the
+National Returns Dashboard:</p>
+<ul>
+<li>
+<p>Gender Pay Gap</p>
+</li>
+<li>
+<p>GPG Detail</p>
+</li>
+<li>
+<p>GPG Bonus</p>
+</li>
+<li>
+<p>GPG Bonus Detail</p>
+</li>
+<li>
+<p>GPG Analysis</p>
+</li>
+<li>
+<p>ONS Return</p>
+</li>
+<li>
+<p>Provider Workforce Return</p>
+</li>
+<li>
+<p>Ethnicity Pay Gap</p>
+</li>
+<li>
+<p>EPG Detail</p>
+</li>
+<li>
+<p>EPG Bonus</p>
+</li>
+<li>
+<p>EPG Bonus Detail</p>
+</li>
+<li>
+<p>Disability Pay Gap</p>
+</li>
+<li>
+<p>DPG Detail</p>
+</li>
+<li>
+<p>DPG Bonus</p>
+</li>
+<li>
+<p>DPG Bonus Detail</p>
+</li>
+<li>
+<p>ASHE</p>
+</li>
+</ul>
+<h2 id="gender-pay-gap">Gender Pay Gap</h2>
+<p>This tab provides reports on the Gender Pay Gap reporting requirement.
+Full details of the requirements for employers and calculations used are
+available on the ESR Hub.</p>
+<p>Please note that employees on full pay as a result of sickness are
+returned in this analysis, however other full pay absences (such as
+Maternity Pay (OMP)) are currently excluded from this report as the
+elements return a cash value only and it is therefore not possible to
+return an hourly rate.</p>
+<p>Prompts</p>
+<p>Snapshot Date</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Gender</p>
+<p>Payroll</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>* Session Multiplier</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Included Elements</p>
+<p>Elements to include Units Worked</p>
+<p>Included Allowance Types</p>
+<p>Allowance Types to include Units Worked</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Gender</th>
+<th>Quartile 1-4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Avg. Hourly Rate</td>
+<td>Female %</td>
+</tr>
+<tr>
+<td>Median Hourly Rate</td>
+<td>Male %</td>
+</tr>
+<tr>
+<td>Gender Difference</td>
+<td>Employee Name</td>
+</tr>
+<tr>
+<td>Gender Pay Gap %</td>
+<td>Employee Number</td>
+</tr>
+<tr>
+<td>Units Worked</td>
+<td>Hourly Rate</td>
+</tr>
+<tr>
+<td>Pay Value</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image2.png" style="width:6.26806in;height:1.69626in"
+alt="A screenshot example of Summary analyses showing various data items for Gender Pay Gap reporting " /></p>
+<h2 id="gender-pay-gap-detail">Gender Pay Gap Detail</h2>
+<p>Description</p>
+<p>This analysis provides a detail view of a range of employee and
+assignment data items for Gender Pay Gap reporting.</p>
+<p>Prompts</p>
+<p>Snapshot Date</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Gender</p>
+<p>Payroll</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>* Session Multiplier</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Included Elements</p>
+<p>Elements to include Units Worked</p>
+<p>Included Allowance Types</p>
+<p>Allowance Types to include Units Worked</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Employee Name</th>
+<th>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Number</td>
+<td>Element Name</td>
+</tr>
+<tr>
+<td>Assignment Number</td>
+<td>Allowance Type</td>
+</tr>
+<tr>
+<td>Payroll</td>
+<td>Units Worked</td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>Units Worked (Included)</td>
+</tr>
+<tr>
+<td>Assignment Category</td>
+<td>Pay Value</td>
+</tr>
+<tr>
+<td>Position</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image3.png" style="width:6.26806in;height:1.64202in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for Gender Pay Gap reporting" /></p>
+<h2 id="gender-pay-gap-bonus">Gender Pay Gap Bonus</h2>
+<p>This tab provides reports on the Gender Pay Gap Bonus reporting
+requirement. Full details of the requirements for employers and
+calculations used are available on the ESR Hub.</p>
+<p>Prompts</p>
+<p>Period End Date Between</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Included Elements</p>
+<p>Allowance Type</p>
+<p>Person Type</p>
+<p>Payroll</p>
+<p>Gender</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Gender</th>
+<th>Employee Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Avg. Pay</td>
+<td>Employee Number</td>
+</tr>
+<tr>
+<td>Median Pay</td>
+<td>Employees Paid Bonus</td>
+</tr>
+<tr>
+<td>Gender Difference</td>
+<td>Total Relevant Employees</td>
+</tr>
+<tr>
+<td>Gender Pay Gap %</td>
+<td>Percentage</td>
+</tr>
+<tr>
+<td>Pay Value</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image4.png" style="width:6.26806in;height:2.11279in"
+alt="A screenshot example of Summary analyses showing various data items for Gender Pay Gap Bonus reporting " /></p>
+<h2 id="gender-pay-gap-bonus-detail">Gender Pay Gap Bonus Detail</h2>
+<p>Description</p>
+<p>This analysis provides a detail view of a range of employee and
+assignment data items for Gender Pay Gap Bonus reporting.</p>
+<p>Prompts</p>
+<p>Period End Date Between</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Included Elements</p>
+<p>Allowance Type</p>
+<p>Person Type</p>
+<p>Payroll</p>
+<p>Gender</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Employee Name</th>
+<th>Payroll</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Number</td>
+<td>Element Name</td>
+</tr>
+<tr>
+<td>Assignment Number</td>
+<td>Allowance Type</td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>Pay Value</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image5.png" style="width:6.26806in;height:1.94604in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for Gender Pay Gap Bonus reporting" /></p>
+<h2 id="gender-pay-gap-analysis">Gender Pay Gap Analysis</h2>
+<p>Description</p>
+<p>The GPG Analysis is assignment based and enables users the ability to
+group the gender pay gap figures by assignment based attributes such as
+organisation and staff group.</p>
+<p>Prompts</p>
+<p>Snapshot Date Select Date</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Gender</p>
+<p>Payroll</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>* Session Multiplier</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Staff Group</p>
+<p>Job Role</p>
+<p>Occupation Code</p>
+<p>Assignment Category</p>
+<p>Assignment Category</p>
+<p>Included Elements</p>
+<p>Elements to include Units Worked</p>
+<p>Included Allowance Types</p>
+<p>Allowance Types to include Units Worked</p>
+<p>Primary Assignments Only</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Female</th>
+<th>Difference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Male</td>
+<td>Pay Gap %</td>
+</tr>
+<tr>
+<td>Employee Name</td>
+<td>Pay Grade</td>
+</tr>
+<tr>
+<td>Assignment Number</td>
+<td>Units Worked</td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>Pay Value</td>
+</tr>
+<tr>
+<td>Position Title</td>
+<td>Hourly Rate</td>
+</tr>
+<tr>
+<td>Staff Group</td>
+<td>Quartile</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Organisation</td>
+</tr>
+<tr>
+<td>Area of Work</td>
+<td>Org Level 1-13</td>
+</tr>
+<tr>
+<td>Assignment Category</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image6.png" style="width:6.26806in;height:2.14025in"
+alt="A screenshot example of Gender Pay Gap Summary and Detail analyses showing various data items for Gender Pay Gap analysis reporting " /></p>
+<h2 id="wdes-tab">WDES Tab</h2>
+<p>Description</p>
+<p>This dashboard provides information to aid organisations in completing
+the WDES return required by NHS England and is based on the Workforce
+Disability Equality Standard (WDES) Technical Guidance.</p>
+<h3 id="applicants-appointed-from-shortlisting">Applicants Appointed from Shortlisting</h3>
+<p>Description</p>
+<p>This analysis is designed to show headcount and ratio of applicants
+appointed for shortlisting or hired grouped by WDES category as at the
+user defined date period.</p>
+<p>Prompts:</p>
+<p>Date Between</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>WDES Category</th>
+<th>Headcount (Hired)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headcount (Shortlisted)</td>
+<td>Ratio (Hired)</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image7.png" style="width:3.5935in;height:2.38455in"
+alt="A screenshot example of a WDES analysis showing headcount and ratio of applicants appointed for shortlisting or hired grouped by WDES category " /></p>
+<h3 id="employees-entering-the-formal-capability-process">Employees Entering the Formal Capability Process</h3>
+<p>Description</p>
+<p>This analysis is designed to show headcount, capability headcount and
+ratio grouped by WDES category as at the user defined date period.</p>
+<p>Prompts:</p>
+<p>Include Cases where Creation Date is within X months</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>WDES Category</th>
+<th>Capability Headcount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headcount</td>
+<td>Ratio</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image8.png" style="width:3.75191in;height:2.50128in"
+alt="A screenshot example of a WDES analysis showing headcount, capability headcount and ratio grouped by WDES category" /></p>
+<h3 id="board-voting">Board Voting</h3>
+<p>Description</p>
+<p>This analysis is designed to show headcount, headcount percentage, board
+headcount and board headcount percentage grouped by WDES category.</p>
+<p>Board Headcount is defined using the following Job Role values:
+'Clinical Director - Dental', 'Clinical Director - Medical', 'Board
+Level Director', 'Chair', 'Chief Executive', 'Chief Information
+Officer', 'Chief Operating Officer', 'Chief People Officer', 'Chief
+Strategy Officer', 'Chief Sustainability Officer', 'Clinical Director',
+'Deputy Chief Executive', 'Director of Nursing', 'Estates and Facilities
+Director', 'Finance Director', 'Improvement Director', 'Medical
+Director', 'Non Executive Director', 'Other Executive Director'.</p>
+<p>Prompts:</p>
+<p>Define Board Members using Job Role =</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>WDES Category</th>
+<th>Board Headcount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headcount</td>
+<td>Board Headcount %</td>
+</tr>
+<tr>
+<td>Headcount %</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image9.png" style="width:4.40131in;height:2.65913in"
+alt="A screenshot example of a WDES analysis showing headcount, headcount percentage, board headcount and board headcount percentage grouped by WDES category" /></p>
+<h3 id="employees-on-afc-grades-1-9-and-vsm">Employees on AfC Grades 1-9 and VSM</h3>
+<p>Description</p>
+<p>This analysis is designed to show WDES bandings (based on Pay Grades)
+and headcount of clinical and non-clinical staff grouped by WDES
+category. This analysis has prompts to allow users to define AfC
+Bandings, consultants and trainees using Pay Grade.</p>
+<p>Prompts:</p>
+<p>Band 1</p>
+<p>Band 2</p>
+<p>Band 3</p>
+<p>Band 4</p>
+<p>Band 5</p>
+<p>Band 6</p>
+<p>Band 7</p>
+<p>Band 8a</p>
+<p>Band 8b</p>
+<p>Band 8c</p>
+<p>Band 8d</p>
+<p>Band 9</p>
+<p>Medical &amp; Dental Trainee Grades</p>
+<p>Medical &amp; Dental Consultant</p>
+<p>Medical &amp; Dental Non-Consultant Career Grade</p>
+<p>View Selectors:</p>
+<p>Table</p>
+<p>Table (including % - shows the headcount percentages of each WDES
+category based on Pay Grades)</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>Clinical/ Non-Clinical</th>
+<th>% (BME)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WDES Banding</td>
+<td>% (White)</td>
+</tr>
+<tr>
+<td>WDES Category</td>
+<td>% (Z Null)</td>
+</tr>
+<tr>
+<td>Headcount</td>
+<td>% (Z Not Stated/ Not Given)</td>
+</tr>
+<tr>
+<td>Headcount (BME)</td>
+<td></td>
+</tr>
+<tr>
+<td>Headcount (White)</td>
+<td></td>
+</tr>
+<tr>
+<td>Headcount (Z Null)</td>
+<td></td>
+</tr>
+<tr>
+<td>Headcount (Z Not Stated/ Not Given)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image10.png" style="width:4.88583in;height:5.09427in"
+alt="A screenshot example of a WDES analysis showing WDES bandings (based on Pay Grades) and headcount of clinical and non-clinical staff grouped by WDES category" /></p>
+<h2 id="wres-tab">WRES Tab</h2>
+<p>Description</p>
+<p>This dashboard provides figures (within the boundaries of ESR) for
+indicators 1-4 and 9, and is based on the Workforce Race Equality
+Standard (WRES) Technical Guidance.</p>
+<p>Prompts:</p>
+<p>Organisation(s)</p>
+<p>Staff Group(s)</p>
+<p>Assignment Category</p>
+<p>Person Type(s)</p>
+<p>Assignment Status</p>
+<p>Occupation Code</p>
+<p>Pay Grade(s)</p>
+<p>Job Sharer</p>
+<p>Primary Assignments Only</p>
+<p>Gender</p>
+<p>Effective Date</p>
+<h3 id="applicants-appointed-from-shortlisting_1">Applicants Appointed from Shortlisting</h3>
+<p>Description</p>
+<p>This analysis is designed to show headcount and ratio of applicants
+appointed for shortlisting or hired grouped by WRES category as at the
+user defined date period.</p>
+<p>Prompts:</p>
+<p>Date Between</p>
+<p>Column Selectors:</p>
+<p>Staff Group</p>
+<p>Gender</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>WRES Grouping</th>
+<th>Headcount (Shortlisted)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headcount (Hired)</td>
+<td>Ratio</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image11.png" style="width:3.74199in;height:2.58649in"
+alt="A screenshot example of a WRES analysis showing headcount and ratio of applicants appointed for shortlisting or hired grouped by WRES category" /></p>
+<h3 id="employees-accessing-non-mandatory-training">Employees Accessing Non-Mandatory Training</h3>
+<p>Description</p>
+<p>This analysis is designed to show headcount, course enrolment headcount
+and ratio grouped by WRES category as at the user defined date period.</p>
+<p>Prompts:</p>
+<p>Class Start Date Between</p>
+<p>Mandatory Course(s)</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>WRES Category</th>
+<th>Enrolment Headcount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headcount</td>
+<td>Ratio</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image12.png" style="width:6.26806in;height:2.66058in"
+alt="A screenshot example of a WRES analysis showing headcount, course enrolment headcount and ratio grouped by WRES category " /></p>
+<h3 id="employees-entering-the-formal-disciplinary-process">Employees Entering the Formal Disciplinary Process</h3>
+<p>Description</p>
+<p>This analysis is designed to show headcount, disciplinary headcount and
+ratio of employees grouped by WRES category. The analysis has been
+defaulted to 12 months but users can define the period required.</p>
+<p>Prompts:</p>
+<p>Include Cases where Creation Date is within X months</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>WRES Category</th>
+<th>Disciplinary Headcount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headcount</td>
+<td>Ratio</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image13.png" style="width:3.54197in;height:2.37061in"
+alt="A screenshot example of a WRES analysis showing headcount, disciplinary headcount and ratio of employees grouped by WRES category" /></p>
+<h3 id="board-voting_1">Board Voting</h3>
+<p>Description</p>
+<p>This analysis is designed to show headcount, headcount percentage, board
+headcount and board headcount percentage grouped by WRES category.</p>
+<p>Board Headcount is defined using the following Job Role values:
+'Clinical Director - Dental', 'Clinical Director - Medical', 'Board
+Level Director', 'Chair', 'Chief Executive', 'Chief Information
+Officer', 'Chief Operating Officer', 'Chief People Officer', 'Chief
+Strategy Officer', 'Chief Sustainability Officer', 'Clinical Director',
+'Deputy Chief Executive', 'Director of Nursing', 'Estates and Facilities
+Director', 'Finance Director', 'Improvement Director', 'Medical
+Director', 'Non Executive Director', 'Other Executive Director'.</p>
+<p>Prompts:</p>
+<p>Define Board Members using Job Role =</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>WRES Category</th>
+<th>Board Headcount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headcount</td>
+<td>Board Headcount %</td>
+</tr>
+<tr>
+<td>Headcount %</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image14.png" style="width:6.26806in;height:2.62107in"
+alt="A screenshot example of a WRES analysis showing headcount, headcount percentage, board headcount and board headcount percentage grouped by WRES category" /></p>
+<h3 id="employees-on-afc-grades-1-9-vsm-and-medical-and-dental">Employees on AfC Grades 1-9, VSM and Medical and Dental</h3>
+<p>Description</p>
+<p>This analysis is designed to show WRES bandings (based on Pay Grades)
+and headcount of clinical and non-clinical staff grouped by WRES
+category. This analysis has prompts to allow users to define AfC
+Bandings, consultants and trainees using Pay Grade.</p>
+<p>Prompts:</p>
+<p>Band 1</p>
+<p>Band 2</p>
+<p>Band 3</p>
+<p>Band 4</p>
+<p>Band 5</p>
+<p>Band 6</p>
+<p>Band 7</p>
+<p>Band 8a</p>
+<p>Band 8b</p>
+<p>Band 8c</p>
+<p>Band 8d</p>
+<p>Band 9</p>
+<p>Medical &amp; Dental Trainee Grades</p>
+<p>Medical &amp; Dental Consultant</p>
+<p>Medical &amp; Dental Non-Consultant Career Grade</p>
+<p>Very Senior Managers</p>
+<p>Column Selectors:</p>
+<p>Staff Group</p>
+<p>Gender</p>
+<p>View Selectors:</p>
+<p>Table</p>
+<p>Table (including % - shows the headcount percentages of each WRES
+category based on Pay Grades)</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>Clinical/ Non-Clinical</th>
+<th>% (BME)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WRES Banding</td>
+<td>% (White)</td>
+</tr>
+<tr>
+<td>WRES Category</td>
+<td>% (Z Null)</td>
+</tr>
+<tr>
+<td>Headcount</td>
+<td>% (Z Not Stated/ Not Given)</td>
+</tr>
+<tr>
+<td>Headcount (BME)</td>
+<td></td>
+</tr>
+<tr>
+<td>Headcount (White)</td>
+<td></td>
+</tr>
+<tr>
+<td>Headcount (Z Null)</td>
+<td></td>
+</tr>
+<tr>
+<td>Headcount (Z Not Stated/ Not Given)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image15.png" style="width:5.76342in;height:5.3588in"
+alt="A screenshot example of a WRES analysis showing WRES bandings (based on Pay Grades) and headcount of clinical and non-clinical staff grouped by WRES category" /></p>
+<h2 id="ons-return-tab">ONS Return Tab</h2>
+<p>Description</p>
+<p>This dashboard provides a headcount grouped by Gender, Location and
+Gender/Location and split into 'Part Time' and 'Full Time' depending on
+the contract hours for the employee (total across all assignments). It
+can assist organisations when completing the ONS Business Register and
+Employment Survey.</p>
+<p>Prompts</p>
+<p>Hours per Session</p>
+<p>Hours to Split at (where contract hours are in sessions, the number of
+sessions are multiplied by the 'hours per session' number above to
+derive the contract hours)</p>
+<p>Exclude Staff where hours &lt;0.00</p>
+<h3 id="ons-return-summary">ONS Return Summary</h3>
+<p>Description</p>
+<p>This analysis provides a headcount grouped by Gender, Location and split
+into 'Part Time' and 'Full Time' (depending on the parameters entered
+into the prompts provided).</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 78%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>Title</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gender</td>
+<td>Gender against the Employee Record</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Location against the Employee Assignment</td>
+</tr>
+<tr>
+<td>City</td>
+<td>City from Location</td>
+</tr>
+<tr>
+<td>Post Code</td>
+<td>Post Code from Location</td>
+</tr>
+<tr>
+<td>Part Time</td>
+<td>Calculated Item</td>
+</tr>
+<tr>
+<td>Full Time</td>
+<td>Calculated Item</td>
+</tr>
+</tbody>
+</table>
+
+<p>Filters</p>
+<p>Exclude Staff where hours &lt;: Users have the option to exclude staff
+where Hours Worked is less than an entered value.</p>
+<p>Example Screenshot</p>
+<p><img src="0/media/image16.png" style="width:6.26806in;height:4.03673in"
+alt="A screenshot example of ONS analysis showing headcount grouped by Gender, Location and split into &#39;Part Time&#39; and &#39;Full Time&#39; " /></p>
+<h3 id="ons-return-detail">ONS Return Detail</h3>
+<p>Description</p>
+<p>This analysis provides a detail view at assignment level of a range of
+assignment data items including a Part-Time / Full-Time status depending
+on the parameters entered into the prompts provided.</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr>
+<th>Employee Number</th>
+<th>Total Hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Assignment Number</td>
+<td>Pay Grade</td>
+</tr>
+<tr>
+<td>Employee Name</td>
+<td>Organisation</td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>Employee Location</td>
+</tr>
+<tr>
+<td>Category (Part-Time / Full-Time)</td>
+<td>City</td>
+</tr>
+<tr>
+<td>Contract Hours</td>
+<td>Post Code</td>
+</tr>
+<tr>
+<td>Frequency</td>
+<td>Staff Group</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image17.png" style="width:6.26806in;height:1.88778in"
+alt="A screenshot example of ONS Detail analysis showing a detail view at assignment level of a range of assignment data items including a Part-Time / Full-Time " /></p>
+<h2 id="provider-workforce-return">Provider Workforce Return</h2>
+<p>Description</p>
+<p>This dashboard page provides a set of analyses designed to aid
+Organisations in the completion of the provider workforce return.</p>
+<p>Prompts</p>
+<p>Organisation(s)</p>
+<p>Assignment Category</p>
+<p>Assignment Status</p>
+<p>Person Type(s)</p>
+<p>Hiring Status</p>
+<p>Effective Date</p>
+<p>Medical &amp; Dental Resident Grades</p>
+<p>Medical &amp; Dental Career/Staff Grades</p>
+<p>Medical &amp; Dental Consultant Grades</p>
+<p>Midwifery Roles</p>
+<h3 id="fte-by-staff-group">FTE by Staff Group</h3>
+<p>Description</p>
+<p>This analysis provides a breakdown and total FTE for specified Staff
+Groups grouped by Occupation Code.</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 51%" />
+<col style="width: 48%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>Title</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total non medical - clinical substantive staff</td>
+<td></td>
+</tr>
+<tr>
+<td>Total medical and dental substantive staff</td>
+<td></td>
+</tr>
+<tr>
+<td>Total non medical - non-clinical substantive staff</td>
+<td></td>
+</tr>
+<tr>
+<td>Staff Group</td>
+<td></td>
+</tr>
+<tr>
+<td>FTE</td>
+<td>Breakdown and total FTE for each Staff Group</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image18.png" style="width:6.26806in;height:3.42014in"
+alt="A screenshot example of Provider Workforce Return summary analysis showing a breakdown and total FTE for specified Staff Groups grouped by Occupation Code" /></p>
+<h3 id="wte-vacancies">WTE Vacancies</h3>
+<p>Description</p>
+<p>This analysis provides a breakdown and total Vacancy FTE for specified
+Staff Groups grouped by Occupation Code. The Vacancy FTE is based on the
+variance between the Actual and Budgeted FTE, examples provided in
+screenshot example below and on the dashboard page.</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 42%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>Title</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Staff Group</td>
+<td></td>
+</tr>
+<tr>
+<td>Vacancy FTE</td>
+<td>breakdown and total Vacancy FTE for each Staff Group</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image19.png" style="width:6.26806in;height:2.8in"
+alt="A screenshot example of Provider Workforce Return summary analysis showing a breakdown and total Vacancy FTE for specified Staff Groups grouped by Occupation Code" /></p>
+<h3 id="maternity-breakdown">Maternity Breakdown</h3>
+<p>Description</p>
+<p>This FTE analysis provides a breakdown and total FTE for Maternity
+employees grouped by Occupation Code. The Vacancies version provides a
+breakdown and total Vacancy FTE for Maternity employees grouped by
+Occupation Code.</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 32%" />
+<col style="width: 66%" />
+</colgroup>
+<thead>
+<tr>
+<th><strong>Title</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maternity Staff Breakdown</td>
+<td></td>
+</tr>
+<tr>
+<td>FTE</td>
+<td>breakdown and total Maternity FTE for each Staff Group</td>
+</tr>
+<tr>
+<td>Vacancy FTE</td>
+<td>breakdown and total Maternity Vacancy FTE for each Staff Group</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image20.png" style="width:6.26806in;height:2.47708in"
+alt="A screenshot example of Provider Workforce Return summary analysis showing a breakdown and total FTE for Maternity employees grouped by Occupation Code" /></p>
+<h2 id="ethnicity-pay-gap">Ethnicity Pay Gap</h2>
+<p>This tab provides reports on the Ethnicity Pay Gap reporting. The
+reports are based on the same methodology as used for Gender Pay Gap
+reporting. Details of the calculations used are available on the ESR
+Hub.</p>
+<p>Prompts</p>
+<p>Snapshot Date</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Assignment Category</p>
+<p>Ethnic Origin</p>
+<p>Payroll</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>* Session Multiplier (Default: 4)</p>
+<p>Staff Group</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Included Elements</p>
+<p>Elements to include Units Worked</p>
+<p>Included Allowance Types</p>
+<p>Allowance Types to include Units Worked</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Ethnic Origin Grouping Summary</th>
+<th>Employee Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Avg. Hourly Rate</td>
+<td>Employee Number</td>
+</tr>
+<tr>
+<td>Median Hourly Rate</td>
+<td>Hourly Rate</td>
+</tr>
+<tr>
+<td>Ethnic Origin Grouping</td>
+<td>Units Worked</td>
+</tr>
+<tr>
+<td>Ethnic Origin</td>
+<td>Pay Value</td>
+</tr>
+<tr>
+<td>Total Relevant Employees</td>
+<td>Quartile 1-4</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image21.png" style="width:6.52651in;height:2.40062in"
+alt="A screenshot example of Summary analyses showing various data items for Ethnicity Pay Gap reporting " /></p>
+<h3 id="ethnicity-pay-gap-detail">Ethnicity Pay Gap Detail</h3>
+<p>Description</p>
+<p>This analysis provides a detail view of a range of employee and
+assignment data items for Ethnicity Pay Gap reporting.</p>
+<p>Prompts</p>
+<p>Snapshot Date</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Assignment Category</p>
+<p>Ethnic Origin</p>
+<p>Payroll</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>Staff Group</p>
+<p>* Session Multiplier (Default: 4)</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Included Elements</p>
+<p>Elements to include Units Worked</p>
+<p>Included Allowance Types</p>
+<p>Allowance Types to include Units Worked</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Employee Name</th>
+<th>Position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Number</td>
+<td>Frequency</td>
+</tr>
+<tr>
+<td>Assignment Number</td>
+<td>Element Name</td>
+</tr>
+<tr>
+<td>Payroll</td>
+<td>Allowance Type</td>
+</tr>
+<tr>
+<td>Ethnic Origin</td>
+<td>Units Worked</td>
+</tr>
+<tr>
+<td>Ethnic Origin Grouping</td>
+<td>Units Worked (Included)</td>
+</tr>
+<tr>
+<td>Assignment Category</td>
+<td>Pay Value</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image22.png" style="width:6.26806in;height:1.31042in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for Ethnicity Pay Gap reporting" /></p>
+<h3 id="ethnicity-pay-gap-bonus">Ethnicity Pay Gap Bonus</h3>
+<p>This tab provides reports on the Ethnicity Pay Gap Bonus reporting.
+Details of the calculations used are available on the ESR Hub.</p>
+<p>Please note that the Summary view restricts Ethnic Origin to the latest
+entry only where Ethnic Origin may have changed in the period. This is
+to prevent double counting of employees. The detail view will return all
+values and split the pay values as appropriate. If users require Average
+Pay values the Detail view should be used and the values calculated
+manually.</p>
+<p>Prompts</p>
+<p>Period End Date Between</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Assignment Category</p>
+<p>Included Elements</p>
+<p>Allowance Type</p>
+<p>Person Type</p>
+<p>Payroll</p>
+<p>Employee Person Type</p>
+<p>Ethnic Origin</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Ethnic Origin</th>
+<th>Employee Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employees Paid Bonus</td>
+<td>Employee Number</td>
+</tr>
+<tr>
+<td>Total Relevant Employees</td>
+<td>Ethnic Origin Grouping</td>
+</tr>
+<tr>
+<td>Percentage</td>
+<td>Pay Value</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image23.png" style="width:6.26806in;height:1.49444in"
+alt="A screenshot example of Summary analyses showing various data items for Ethnicity Pay Gap Bonus reporting " /></p>
+<h3 id="ethnicity-pay-gap-bonus-detail">Ethnicity Pay Gap Bonus Detail</h3>
+<p>Description</p>
+<p>This analysis provides a detail view of a range of employee and
+assignment data items for Ethnicity Pay Gap Bonus reporting.</p>
+<p>Prompts</p>
+<p>Period End Date Between</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Assignment Category</p>
+<p>Included Elements</p>
+<p>Allowance Type</p>
+<p>Person Type</p>
+<p>Payroll</p>
+<p>Employee Person Type</p>
+<p>Ethnic Origin</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Employee Name</th>
+<th>Payroll</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Number</td>
+<td>Element Name</td>
+</tr>
+<tr>
+<td>Assignment Number</td>
+<td>Allowance Type</td>
+</tr>
+<tr>
+<td>Ethnic Origin</td>
+<td>Pay Value</td>
+</tr>
+<tr>
+<td>Ethnic Origin Grouping</td>
+<td>Staff Group</td>
+</tr>
+<tr>
+<td>Occupation Code</td>
+<td>Pay Grade</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image24.png" style="width:6.26806in;height:1.97847in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for Ethnicity Gap Bonus reporting" /></p>
+<h2 id="disability-pay-gap">Disability Pay Gap</h2>
+<p>This tab provides reports on the Disability Pay Gap reporting. The
+reports are based on the same methodology as used for Gender Pay Gap
+reporting. Details of the calculations used are available on the ESR
+Hub.</p>
+<p><strong>Note:</strong> Disability Pay Gap reporting within ESRBI currently contains
+assignment based prompts (such as Staff Group). Users should be aware
+that filtering using these prompts may affect an employee’s average
+hourly rate (for example where an employee has more than one assignment
+across different Staff Groups). It is therefore advised that
+organisations use these prompts for analysis only, being mindful of the
+above.</p>
+<p>Prompts</p>
+<p>Snapshot Date</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Assignment Category</p>
+<p>Disability Category</p>
+<p>Payroll</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>Staff Group</p>
+<p>* Session Multiplier (Default: 4)</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Included Elements</p>
+<p>Elements to include Units Worked</p>
+<p>Included Allowance Types</p>
+<p>Allowance Types to include Units Worked</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Disability Grouping</th>
+<th>Quartile 1-4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mean Hourly Rate</td>
+<td>Employee Name</td>
+</tr>
+<tr>
+<td>Median Hourly Rate Grouping</td>
+<td>Employee Number</td>
+</tr>
+<tr>
+<td>Total Full Pay Relevant Employees</td>
+<td>Units Worked</td>
+</tr>
+<tr>
+<td>Disability Category</td>
+<td>Pay Value</td>
+</tr>
+<tr>
+<td>Avg. Hourly Rate</td>
+<td>Hourly Rate</td>
+</tr>
+<tr>
+<td>Median Hourly Rate</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image25.png" style="width:6.26806in;height:2.33472in"
+alt="A screenshot example of Summary analyses showing various data items for Disability Pay Gap reporting " /></p>
+<h3 id="disability-pay-gap-detail">Disability Pay Gap Detail</h3>
+<p>Description</p>
+<p>This analysis provides a detail view of a range of employee and
+assignment data items for Disability Pay Gap reporting.</p>
+<p><strong>Note:</strong> This detail analysis includes all Disabilities an employee has
+against their employee record in ESR. This may mean an increased number
+of rows when compared to the GPG or EPG. If users require a single row
+per employee, please right click on the Disability Category header and
+select Exclude Column.</p>
+<p>Prompts</p>
+<p>Snapshot Date</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Assignment Category</p>
+<p>Disability Category</p>
+<p>Payroll</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>Staff Group</p>
+<p>* Session Multiplier (Default: 4)</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Included Elements</p>
+<p>Elements to include Units Worked</p>
+<p>Included Allowance Types</p>
+<p>Allowance Types to include Units Worked</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Employee Name</th>
+<th>Position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Number</td>
+<td>Frequency</td>
+</tr>
+<tr>
+<td>Assignment Number</td>
+<td>Element Name</td>
+</tr>
+<tr>
+<td>Payroll</td>
+<td>Allowance Type</td>
+</tr>
+<tr>
+<td>Disability Category</td>
+<td>Units Worked</td>
+</tr>
+<tr>
+<td>Disability Grouping</td>
+<td>Units Worked (Included)</td>
+</tr>
+<tr>
+<td>Assignment Category</td>
+<td>Pay Value</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image26.png" style="width:6.26806in;height:1.6375in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for Disability Pay Gap reporting" /></p>
+<h3 id="disability-pay-gap-bonus">Disability Pay Gap Bonus</h3>
+<p>This tab provides reports on the Disability Pay Gap Bonus reporting.
+Details of the calculations used are available on the ESR Hub.</p>
+<p>Prompts</p>
+<p>Period End Date Between</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Assignment Category</p>
+<p>Included Elements</p>
+<p>Allowance Type</p>
+<p>Person Type</p>
+<p>Payroll</p>
+<p>Staff Group</p>
+<p>Employee Person Type</p>
+<p>Disability Category</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Disability Origin</th>
+<th>Employee Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employees Paid Bonus</td>
+<td>Employee Number</td>
+</tr>
+<tr>
+<td>Total Relevant Employees</td>
+<td>Disability Category</td>
+</tr>
+<tr>
+<td>Percentage</td>
+<td>Disability Grouping</td>
+</tr>
+<tr>
+<td></td>
+<td>Pay Value</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image27.png" style="width:6.26806in;height:1.23125in"
+alt="A screenshot example of Summary analyses showing various data items for Disability Pay Gap Bonus reporting " /></p>
+<h3 id="disability-pay-gap-bonus-detail">Disability Pay Gap Bonus Detail</h3>
+<p>Description</p>
+<p>This analysis provides a detail view of a range of employee and
+assignment data items for Disability Pay Gap Bonus reporting.</p>
+<p>Prompts</p>
+<p>Period End Date Between</p>
+<p>Employee Number</p>
+<p>Assignment Number</p>
+<p>Assignment Category</p>
+<p>Included Elements</p>
+<p>Allowance Type</p>
+<p>Person Type</p>
+<p>Payroll</p>
+<p>Staff Group</p>
+<p>Employee Person Type</p>
+<p>Disability Category</p>
+<p>Assignment Status</p>
+<p>PAYE Reference</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Employee Name</th>
+<th>Payroll</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Number</td>
+<td>Element Name</td>
+</tr>
+<tr>
+<td>Assignment Number</td>
+<td>Allowance Type</td>
+</tr>
+<tr>
+<td>Disability Category</td>
+<td>Pay Value</td>
+</tr>
+<tr>
+<td>Disability Grouping</td>
+<td>Staff Group</td>
+</tr>
+<tr>
+<td>Occupation Code</td>
+<td>Pay Grade</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image28.png" style="width:6.26806in;height:1.99722in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for Disability Gap Bonus reporting" /></p>
+<h2 id="staff-survey">Staff Survey</h2>
+<p>Description</p>
+<p>This dashboard page provides analyses designed to aid Organisations in
+the completion of the yearly NHS Staff Survey. This has been developed
+in collaboration with the Survey Coordination Centre and NHS England.</p>
+<p>Prompts</p>
+<p>Organisation(s)</p>
+<p>Staff Group(s)</p>
+<p>Exclude Role(s)</p>
+<p>Person Type(s)</p>
+<p>Employee Person Type(s)</p>
+<p>Assignment Status</p>
+<p>Occupation Code</p>
+<p>Employee Location</p>
+<p>Effective Date</p>
+<p>Column Selectors</p>
+<p>Organisation Level 1-13</p>
+<p>Organisation Name</p>
+<h3 id="substantive-bank">Substantive / Bank</h3>
+<p>Description</p>
+<p>There are two analyses on this page with the same number of fields but
+designed differently to return a list of employees eligible for the
+Substantive survey and Bank survey.</p>
+<p>Further information including the criteria used is available via the
+dashboard page help link.</p>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Organisation Name</th>
+<th>Assignment Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Number</td>
+<td>Assignment Category</td>
+</tr>
+<tr>
+<td>Employee Last Name</td>
+<td>Employee Address Line 1</td>
+</tr>
+<tr>
+<td>Employee First Name</td>
+<td>Employee Address Line 2</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>Employee Address Line 3</td>
+</tr>
+<tr>
+<td>Latest Start Date</td>
+<td>City</td>
+</tr>
+<tr>
+<td>Employee Person Type</td>
+<td>Region</td>
+</tr>
+<tr>
+<td>Ethnic Code</td>
+<td>Postal Code</td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>Employee Email Address</td>
+</tr>
+<tr>
+<td>Position Title</td>
+<td>Personal Email</td>
+</tr>
+<tr>
+<td>Staff Group</td>
+<td>Mobile</td>
+</tr>
+<tr>
+<td>Occupation Code</td>
+<td>Absence Category</td>
+</tr>
+<tr>
+<td>Role</td>
+<td>Absence Start Date</td>
+</tr>
+<tr>
+<td>Area of Work</td>
+<td>Absence End Date</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Absence Days</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image29.png" style="width:6.26806in;height:1.57778in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for Staff Survey reporting" /></p>
+<h2 id="ashe">ASHE</h2>
+<p>Description</p>
+<p>This dashboard page provides a set of analyses designed to assist
+Organisations with the Annual Survey of Hours and Earnings (ASHE) return
+for the Office for National Statistics (ONS).</p>
+<p>For pay affecting absences, users can refer to the Absence Detail
+analysis within the NHS Absence Dashboard.</p>
+<p>For Apprenticeships, users can use the Apprenticeship Detail analysis
+within the NHS Learning Administration Dashboard or NHS Staff in Post
+Dashboard.</p>
+<p>Further information is available via the Dashboard page help link.</p>
+<p>Prompts</p>
+<p>Person Type(s)</p>
+<p>Employee Person Type(s)</p>
+<p>Assignment Category</p>
+<p>Assignment Status</p>
+<p>NI Number</p>
+<p>ASHE Report Required Date</p>
+<h3 id="assignments">Assignments</h3>
+<h4 id="ashe-employee-detail">ASHE Employee Detail</h4>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Assignment Number</th>
+<th>Start Date in Position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Last Name</td>
+<td>Assignment Category</td>
+</tr>
+<tr>
+<td>NI Number</td>
+<td>Contract Hours</td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>Pay Scale</td>
+</tr>
+<tr>
+<td>Assignment Status</td>
+<td>Manager Role</td>
+</tr>
+<tr>
+<td>Date of Birth</td>
+<td>Work - Postcode 1</td>
+</tr>
+<tr>
+<td>Employee Latest Start Date</td>
+<td>Work - Postcode 2</td>
+</tr>
+<tr>
+<td>Position</td>
+<td>Home - Postcode 1</td>
+</tr>
+<tr>
+<td>Role</td>
+<td>Home - Postcode 2</td>
+</tr>
+<tr>
+<td>Position Year</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image30.png" style="width:6.26806in;height:1.70347in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for ASHE reporting" /></p>
+<h4 id="ashe-annual-leave">ASHE Annual Leave</h4>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Assignment Number</th>
+<th>Entitlement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NI Number</td>
+<td>Units</td>
+</tr>
+<tr>
+<td>Employee Last Name</td>
+<td>Include Bank Holidays</td>
+</tr>
+<tr>
+<td>Previous Year Carryover</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image31.png" style="width:6.26806in;height:1.64931in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for ASHE annual leave reporting" /></p>
+<h3 id="payroll-pension">Payroll &amp; Pension</h3>
+<p>Prompts</p>
+<p>Element Name (Basic)</p>
+<p>Element Name (OT)</p>
+<p>Element Name (Enhanced)</p>
+<p>Element Name (Bonus)</p>
+<p>Element Name (Other Pay)</p>
+<h4 id="ashe-payroll">ASHE Payroll</h4>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Employee Number</th>
+<th>Premium Pay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Last Name</td>
+<td>Bonus/Incentive Pay</td>
+</tr>
+<tr>
+<td>NI Number</td>
+<td>Other Pay</td>
+</tr>
+<tr>
+<td>Pay Period</td>
+<td>Gross Pay - Pay Period</td>
+</tr>
+<tr>
+<td>Period Start Date</td>
+<td>Pensionable Pay</td>
+</tr>
+<tr>
+<td>Basic Pay</td>
+<td>Pension EEs</td>
+</tr>
+<tr>
+<td>Basic Hours</td>
+<td>Pension ERs</td>
+</tr>
+<tr>
+<td>Overtime Pay</td>
+<td>Gross Pay - Annual</td>
+</tr>
+<tr>
+<td>Overtime Hours</td>
+<td>Gross Pay - Annual (Bonus)</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image32.png" style="width:6.31944in;height:1.75454in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for ASHE Payroll reporting" /></p>
+<h4 id="ashe-pension-schemes">ASHE Pension Schemes</h4>
+<p>Data Items</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Assignment Number</th>
+<th>NI Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Employee Last Name</td>
+<td>Scheme Name</td>
+</tr>
+</tbody>
+</table>
+
+<p>Example Screenshot</p>
+<p><img src="0/media/image33.png" style="width:4.04608in;height:1.89125in"
+alt="A screenshot example of a Detail analysis showing a range of employee and assignment data items for ASHE Pension Schemes reporting" /></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="index.html" class="btn btn-neutral float-left" title="Home"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="Absence%20Dashboard.html" class="btn btn-neutral float-right" title="Absence Dashboard">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="index.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="Absence%20Dashboard.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
